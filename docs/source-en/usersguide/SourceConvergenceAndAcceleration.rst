@@ -59,6 +59,7 @@ Shannon entropy or progressive relative entropy is defined by the following inpu
   [Bound = <xMin xMax yMin yMax zMin zMax>]
   [PRE = <flag>]
   [Output = <flag>]
+  [Normalize = <flag>]
 
 where,
 
@@ -82,6 +83,9 @@ where,
    no neutron source fractions are output; when \ **Output = 1** \, the neutron source fractions for each generation
    are output to the \ **convergence/source** \ data set in the \ **.Info.h5** \ file, and each generation of
    data sets is named after the generation.
+
+-  **Normalize** \ specifies whether to output a normalized Shannon entropy or PRE. When \ **Normalize = 1** \, the
+   normalized Shannon entropy or PRE will be output; when \ **Normalize = 0** \ (default), it will not be output.
 
 .. _section_eng_fsc_fet:
 
