@@ -39,7 +39,7 @@ computational efficiency.
 
 Current RMC version: RMC 3.5.0
 
-Branch (git-sha): 265d7ec3e8bb4d0774cb0540c1dad226219e3bd6 815d370488564ab42d043887696b4db0199af2ad
+Branch (git-sha): 6bcb98ec6cae04877331cee08b96c5f172fa9d39 815d370488564ab42d043887696b4db0199af2ad
 
 |
 
